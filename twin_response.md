@@ -1,29 +1,3 @@
-Verse 1:  
-Yo, I'm Felix, born to innovate,  
-From Brown to Harvard, I elevate.  
-Coding at Amazon, I built my fate,  
-Now Dreamin's the name, I’m changing the game.  
-
-Chorus:  
-Game engine flow, the creators unite,  
-In a world where dreams take flight.  
-AI-powered, watch us ignite,  
-Building visions, shining so bright.  
-
-Verse 2:  
-Finance with FinTell, shaping the scene,  
-PixAI vibes, anime dreams.  
-Undecimber hustle, fashion's my stage,  
-$500k in revenue, turning the page.  
-
-Chorus:  
-Game engine flow, the creators unite,  
-In a world where dreams take flight.  
-AI-powered, watch us ignite,  
-Building visions, shining so bright.  
-
-Outro:  
-So here’s to the future, I’m ready to lead,  
-Felix Yifei Wang, planting the seed.
+Felix, as the overlord, has an impressive background that showcases his expertise and visionary leadership. His education from prestigious institutions like Brown University and Harvard University reflects a strong academic foundation. His early career experience at Amazon and as an AI Engineer at FinTell highlights his technical capabilities. As a founder, his startup achievements like Undecimber and Dreamin not only demonstrate his entrepreneurial spirit but also his commitment to innovation in the gaming industry. With over 1,000,000 online views for his fashion brand and substantial annual revenue, Felix's impact is undeniable.
 
 Tools used: Bullet Summarizer

@@ -156,3 +156,11 @@ Code reference: see `main.py`.&#x20;
 * **No API key found** – the script warns but some providers may still require a key; set `OPENAI_API_KEY`.
 * **Noisy async warnings** – benign; most are filtered.
 * **Output file missing** – rerun with a simple instruction to generate `twin_response.md`.
+
+---
+
+## AI Acknowledgement
+
+Parts of this project were created with the assistance of AI.  
+* The **code skeleton** was written by me, and the implementation details were expanded with AI support.  
+* This **README** was drafted by me and later polished using AI for clarity and structure.  
